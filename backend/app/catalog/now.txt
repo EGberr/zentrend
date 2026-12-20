@@ -1,0 +1,118 @@
+# What is bought, searched, worn or played at the end of 2026, per category, best known first. Chosen by hand, checked by
+# code: an entry is shown only while its words are in the collected source, and for 8 months after that source was published.
+# category | name (or name = French name) | words to find in the source | who (teens, young, all) | the fact (en) | (fr) | link (trend:id or brand:id)
+video-games | Grand Theft Auto VI | delivered the biggest video game launch in US history | all | Best-selling game in the US in November | Jeu le plus vendu aux États-Unis en novembre | trend:gta-6
+video-games | Zelda: Ocarina of Time | 2. The Legend of Zelda: Ocarina of Time (2026) | all | No. 2 in the US in November | N° 2 aux États-Unis en novembre | trend:zelda-oot
+video-games | Call of Duty: Modern Warfare 4 | 3. Call of Duty: Modern Warfare 4 | all | No. 3 in the US in November | N° 3 aux États-Unis en novembre | trend:cod-mw4
+video-games | EA Sports FC 27 | 6. EA Sports FC 27 | all | No. 6 in the US in November | N° 6 aux États-Unis en novembre | trend:ea-fc-27
+video-games | Block Blast! | - Block Blast! | all | Most downloaded free iPhone game in France in 2026 | Jeu iPhone gratuit le plus téléchargé en France en 2026 |
+video-games | Roblox | - Roblox | all | Among the most downloaded iPhone games of 2026 | Parmi les jeux iPhone les plus téléchargés de 2026 | trend:roblox
+gaming-hardware | Nintendo Switch 2 | Switch 2 led the month in both units and dollars | all | Best-selling console in the US in November | Console la plus vendue aux États-Unis en novembre | trend:switch-2
+gaming-hardware | PlayStation 5 | with PS5 second and Xbox Series third | all | No. 2 in the US in November | N° 2 aux États-Unis en novembre | trend:ps5
+gaming-hardware | Xbox Series | Xbox Series hardware unit sales up 147% | all | +147% units in a year, carried by GTA VI | +147 % de ventes en un an, portée par GTA VI |
+gaming-hardware | Nex Playground | Nex Playground led at about 21,670 units | all | Top TikTok Shop product on Black Friday (estimate) | Produit n° 1 de TikTok Shop au Black Friday (estimation) | trend:nex-playground
+smartphones | iPhone Duo | demand for the PS5 Pro and iPhone Duo far exceed supply | all | More demand than stock on StockX | Plus de demande que de stock sur StockX | trend:iphone-duo
+ai-tools | ChatGPT | ChatGPT conserve la première place des applications gratuites | all | Most downloaded iPhone app in France in 2026 | Appli iPhone la plus téléchargée en France en 2026 | trend:chatgpt
+ai-tools | Gemini | en décrochant la deuxième position | all | No. 2 in France in 2026 | N° 2 en France en 2026 | trend:gemini-ai
+ai-tools | Claude | Claude est troisième | all | No. 3 in France in 2026 | N° 3 en France en 2026 | trend:claude-ai
+social-apps | TikTok | - TikTok - Videos, Shop & LIVE | all | Among the most downloaded iPhone apps in the US in 2026 | Parmi les applis iPhone les plus téléchargées aux États-Unis en 2026 | brand:tiktok
+social-apps | Threads | - Threads | all | Same ranking, just behind | Même classement, juste derrière | trend:threads
+social-apps | CapCut | - CapCut | all | Video editing, top 10 in France too | Le montage vidéo, aussi dans le top 10 français | trend:capcut
+shopping-apps | TikTok Shop | saw 84% year-over-year sales growth | all | +84% sales in the US in November | +84 % de ventes aux États-Unis en novembre | trend:tiktok-shop
+shopping-apps | Vinted | took roughly a quarter of all US resale spending | all | A quarter of US resale spending in one year | Un quart de la revente américaine en un an | trend:vinted
+shopping-apps | Shop | - Shop | all | Shopify's app, top 10 in France in 2026 | L'appli de Shopify, top 10 en France en 2026 | brand:shopify
+investing | Revolut | - Revolut | all | Top 10 iPhone apps in France in 2026 | Top 10 des applis iPhone en France en 2026 | trend:revolut
+online-learning | AnkiMobile | - AnkiMobile Flashcards | all | Top 10 paid iPhone apps in France | Top 10 des applis iPhone payantes en France | trend:anki
+music | Bad Bunny | most-streamed artist for the fifth time | all | Most-streamed artist in the world in 2026 | Artiste le plus écouté au monde en 2026 | trend:bad-bunny
+music | Jul | most-streamed artist in France on Spotify for the sixth consecutive year | all | No. 1 in France, sixth year in a row | N° 1 en France, sixième année de suite | trend:jul
+music | Theodora & Disiz = Theodora et Disiz | melodrama, by Theodora and Disiz, which takes the top spot | all | “melodrama”, song of the year in France | « melodrama », chanson de l'année en France | trend:theodora
+music | Katseye | KATSEYE earns the very first global breakout artist of the year | all | Global breakout artist of the year | Révélation mondiale de l'année | trend:katseye
+video-streaming | Heated Rivalry | - Heated Rivalry | all | No. 1 rising series on Google in 2026 | Série n° 1 des recherches en hausse sur Google en 2026 | trend:heated-rivalry
+video-streaming | Off Campus | - Off Campus | all | No. 2 rising series on Google | Série n° 2 sur Google |
+video-streaming | The Odyssey | - The Odyssey | all | No. 1 rising film on Google in 2026 | Film n° 1 des recherches en hausse sur Google en 2026 | trend:the-odyssey
+video-streaming | Toy Story 5 | - Toy Story 5 | all | No. 2 rising film on Google | Film n° 2 sur Google |
+books | Fourth Wing | the title named in the most videos was Fourth Wing | all | Most named title on BookTok, May to August | Titre le plus cité sur BookTok, de mai à août | trend:fourth-wing
+books | A Court of Thorns and Roses | then A Court of Thorns and Roses by Sarah J. Maas | all | No. 2 on BookTok, two sequels due in 2027 | N° 2 sur BookTok, deux suites prévues en 2027 | trend:acotar
+books | Throne of Glass | and Throne of Glass by Sarah J. Maas | all | No. 3 on BookTok | N° 3 sur BookTok |
+collectibles | NeeDoh | NeeDoh products reselling for seven times retail | all | Squishies resold at seven times their price | Des squishies revendus sept fois leur prix | trend:needoh
+collectibles | Pokémon cards = Cartes Pokémon | holding nine of the 10 best-selling trading card products | all | 9 of the 10 best-selling card products on StockX | 9 des 10 cartes les plus vendues sur StockX | trend:pokemon-cards
+collectibles | Basketball cards = Cartes de basket | Spend on basketball trading cards is up 462% | all | +462% spending on StockX | +462 % de dépenses sur StockX |
+collectibles | Disney Lorcana | average price premium climbing from 25% to 262% | all | +39% sales, resale premium at 262% | +39 % de ventes, surcote à 262 % | trend:disney-lorcana
+hobbies | Screen-free gifts = Cadeaux sans écran | (78%) are interested in screen-free gifts like puzzles | young | 78% of US Gen Z want some: puzzles, art supplies | 78 % de la Gen Z américaine en veut : puzzles, matériel d'art |
+hobbies | Hobby nights at home = Soirées créatives à la maison | dedicated nights for painting challenges, crochet circles | young | Pinterest's 2027 forecast for Gen Z | La prévision 2027 de Pinterest pour la Gen Z |
+sneakers | Vans | Vans sales quadrupled (+301%) | all | Sales x4 on StockX in 2026 | Ventes multipliées par 4 sur StockX en 2026 | brand:vans
+sneakers | Saucony | Saucony (+239%) is the fastest-growing sneaker brand | all | Fastest-growing brand on StockX, +239% | Plus forte hausse sur StockX, +239 % | brand:saucony
+sneakers | Jordan 5 | led by the Jordan 5 (+73%) | all | +73% on StockX | +73 % sur StockX | trend:air-jordan
+sneakers | On | On gained share, especially with teen boys | teens | Gains ground with US teen boys, while Nike slips to 45% | Progresse chez les ados américains, Nike recule à 45 % | brand:on-running
+shoes | Birkenstock & Ugg = Birkenstock et Ugg | included Ugg and Birkenstock in footwear | teens | Favourites of US teen girls in autumn 2026 | Chouchous des adolescentes américaines à l'automne 2026 | brand:birkenstock
+shoes | Crocs | Crocs sales are up 13% | all | Back up 13% on StockX after two down years | En hausse de 13 % sur StockX après deux ans de baisse | brand:crocs
+shoes | Kitten heels with tights = Petits talons et collants | kitten heels with tights +50% | young | +50% searches on Pinterest | +50 % de recherches sur Pinterest | trend:kitten-heels
+shoes | Chanel ballet flats = Ballerines Chanel | 9. Chanel Ballet Flats | all | Top 10 hottest products on Lyst | Top 10 des produits les plus désirés sur Lyst | trend:ballet-flats
+clothing | Hollister, PacSun, American Eagle | accounted for 23% of the fashion mindshare | teens | 23% of US teens' favourite brands, +8 points | 23 % des marques préférées des ados américains, +8 points | brand:american-eagle
+clothing | Lace bloomers = Bloomers en dentelle | 6. Free People Forever Young Bloomer Pants | all | No. 6 hottest product on Lyst | N° 6 des produits les plus désirés sur Lyst | trend:bloomers
+clothing | Vale Forever | to the No. 5 apparel brand on the platform in October | all | Unknown a year ago, No. 5 on StockX | Inconnue il y a un an, n° 5 sur StockX |
+clothing | Granny jeans, 70s vests = Jean de mamie, gilet 70s | - Granny jeans | all | Top rising “how to style” searches on Google | En tête des « comment porter » sur Google |
+activewear | Alo Yoga | Alo Yoga sales are up more than 6,000% | all | Sales x60 on StockX, loved by US teens | Ventes multipliées par 60 sur StockX, aimée des ados américains | brand:alo
+activewear | Gymshark | Gymshark sales are up 151% | all | +151% sales on StockX | +151 % de ventes sur StockX | brand:gymshark
+activewear | Lululemon, falling = Lululemon, en recul | Lululemon lost mindshare for the fifth consecutive survey | teens | Fifth survey in a row in decline with US teens | Cinquième enquête de recul de suite chez les ados américains | brand:lululemon
+bags | Coach | with 60% calling it their favorite brand | teens | Favourite bag brand of 60% of US teen girls, up from 43% a year ago | Marque de sacs préférée de 60 % des adolescentes américaines, contre 43 % un an avant | brand:coach
+bags | Prada Wish pouch | 1. Prada Wish Silk Duchesse Pouch | all | Hottest product on Lyst, third quarter 2026 | Produit le plus désiré sur Lyst, 3e trimestre 2026 |
+bags | COS Trullo | 2. COS Trullo Flap Bag | all | No. 2 on Lyst | N° 2 sur Lyst |
+secondhand | Zara on Vinted = Zara sur Vinted | The 2026 Vinted resale data report | all | Most favourited brand on Vinted, 23% of likes | Marque la plus mise en favori sur Vinted, 23 % des cœurs | brand:zara
+secondhand | The 2010s look = Le look 2010 | “2010-2012 style,” which increased by 390 percent | all | +390% searches on Depop | +390 % de recherches sur Depop |
+secondhand | Vintage Supreme | Supreme, which increased by 85 percent | all | +85% searches on Depop | +85 % de recherches sur Depop |
+jewelry | Waist chains = Chaînes de taille | dangling waist chain +260% | young | +260% saves on Pinterest | +260 % d'enregistrements sur Pinterest | trend:waist-chains
+jewelry | Cartier Tank | 10. Cartier Tank Watch | all | Back in Lyst's top 10 for the first time since 2021 | De retour dans le top 10 de Lyst, une première depuis 2021 |
+jewelry | Metallic hoops = Créoles métalliques | metallic silver hoop earrings +255% | young | +255% clicks on Pinterest | +255 % de clics sur Pinterest |
+eyewear | Thin metal frames = Montures fines en métal | thin metal frame glasses +140% | young | +140% searches on Pinterest | +140 % de recherches sur Pinterest |
+eyewear | Phoebe Philo Peak | 7. Phoebe Philo Peak Sunglasses | all | No. 7 hottest product on Lyst | N° 7 des produits les plus désirés sur Lyst |
+makeup | e.l.f. | remains the No. 1 cosmetics brand at 33% mindshare | teens | No. 1 with US teen girls, 33% | N° 1 chez les adolescentes américaines, 33 % | brand:elf
+makeup | rhode | jumped from No. 16 to No. 3 in cosmetics | teens | From No. 16 to No. 3 in a year | De la 16e à la 3e place en un an | brand:rhode
+makeup | Chrome eyeliner = Eye-liner chromé | chrome eyeliner +520% | young | +520% clicks on Pinterest | +520 % de clics sur Pinterest |
+skincare | CeraVe | - CeraVe 30% | teens | No. 1 with US teen girls, 30% | N° 1 chez les adolescentes américaines, 30 % | brand:cerave
+skincare | Medicube | Medicube rose to No. 6 in skincare | teens | First K-beauty brand in the US teen ranking | Première marque K-beauty du classement des ados américains | brand:medicube
+skincare | PDRN collagen balm = Baume collagène au PDRN | PDRN Pink Collagen Multi Balm | all | $4.1M on TikTok Shop US in one month (estimate) | 4,1 M$ sur TikTok Shop US en un mois (estimation) | trend:pdrn
+haircare | Rosemary & rice water = Romarin et eau de riz | Rosemary & Rice Water (Nature x Science) | all | 360,000 sold on TikTok Shop US in three months (estimate) | 360 000 vendus sur TikTok Shop US en trois mois (estimation) | trend:hair-oiling
+haircare | Plaid hair = Cheveux à carreaux | plaid hair +220% | young | +220% searches on Pinterest | +220 % de recherches sur Pinterest |
+fragrance | Qawafi Voyage Nova | Voyage Nova Extrait De Parfum (QAWAFI) | all | $6M on TikTok Shop US in three months (estimate) | 6 M$ sur TikTok Shop US en trois mois (estimation) |
+fragrance | Honey Oud | Honey Oud Eau de Parfum (Bella Vita) | all | $20, 268,000 sold on TikTok Shop US (estimate) | 20 $, 268 000 vendus sur TikTok Shop US (estimation) | trend:oud
+fragrance | Bath & Body Works | is still the top fragrance brand among girls | teens | No. 1 with US teen girls, but 13 points down in three years | N° 1 chez les adolescentes américaines, mais 13 points de moins en trois ans | brand:bath-body-works
+mens-grooming | Based Bodyworks | took No. 2 in boys’ skincare at 10% | teens | Born on TikTok, No. 2 with US teen boys | Née sur TikTok, n° 2 chez les ados américains |
+mens-grooming | CeraVe | - CeraVe 49% | teens | 49% of US teen boys' first choice | Premier choix de 49 % des ados américains | brand:cerave
+nail-care | Jelly plaid nails = Ongles gelée à carreaux | jelly plaid nails +3,570% | young | +3,570% saves on Pinterest | +3 570 % d'enregistrements sur Pinterest |
+nail-care | Glitter fairy nails = Ongles de fée pailletés | fairy glitter nails +155% | young | +155% clicks on Pinterest | +155 % de clics sur Pinterest |
+nail-care | Pierced nails = Ongles percés | pierced nails +80% | young | +80% searches on Pinterest | +80 % de recherches sur Pinterest |
+energy-drinks | Loaded tea | Loaded Tea Single Packet | all | 329,000 packets on TikTok Shop US in two months (estimate) | 329 000 sachets sur TikTok Shop US en deux mois (estimation) |
+functional-drinks | Dirty soda | its share of all US social posts more than doubled | all | Twice as present in US posts in a year, peak in June | Deux fois plus présent dans les posts américains en un an, pic en juin | trend:dirty-soda
+functional-drinks | Shirley Temple | Dirty soda, hot honey, Shirley Temple and ube gained share | all | Rising in US social posts | En hausse dans les posts américains | trend:shirley-temple
+coffee-matcha | Cream cheese cold foam = Mousse froide au cream cheese | cream cheese cold foam an established trend | all | Rising in US custom drink posts | En hausse dans les posts américains de boissons |
+coffee-matcha | Raspberry Danish latte = Latte danish framboise | - Raspberry Danish latte | all | Top 10 rising viral foods on Google | Top 10 des recettes virales sur Google |
+snacks | Hot honey | Dirty soda, hot honey, Shirley Temple and ube gained share | all | Rising in US social posts | En hausse dans les posts américains | trend:hot-honey
+snacks | Beef broth bowl = Bol de bouillon de bœuf | - Beef broth bowl | all | No. 3 rising viral food on Google | N° 3 des recettes virales sur Google |
+snacks | Pickle dip = Dip aux cornichons | - Pickle dip | all | Top 10 rising viral foods on Google | Top 10 des recettes virales sur Google |
+sweets | Dot cake | - Dot cake | all | No. 1 rising viral food on Google in 2026 | N° 1 des recettes virales sur Google en 2026 |
+sweets | Japanese cheesecake = Cheesecake japonais | - Japanese cheesecake | all | No. 2 rising viral food on Google | N° 2 des recettes virales sur Google | trend:japanese-cheesecake
+sweets | Dubai chocolate, cooling = Chocolat Dubaï, en recul | share of all US social posts is down 43% | all | -43% in US posts in a year | -43 % dans les posts américains en un an | trend:dubai-chocolate
+asian-food | Blanket dumplings = Raviolis couverture | - Blanket dumplings | all | Top 10 rising viral foods on Google | Top 10 des recettes virales sur Google |
+asian-food | Dumpling lasagna = Lasagnes de raviolis | - Dumpling lasagna | all | Same list | Même liste |
+alcohol | Bloody Molly | - Bloody Molly | all | No. 1 rising cocktail on Google in 2026 | Cocktail n° 1 des recherches en hausse sur Google en 2026 |
+alcohol | Sarti spritz | - Sarti spritz | all | No. 2 on Google | N° 2 sur Google | trend:spritz
+alcohol | Hugo spritz | - Hugo spritz | all | No. 3 on Google | N° 3 sur Google | trend:spritz
+food-delivery | Jollibee x Final Fantasy XIV | - Jollibee x Final Fantasy XIV | all | No. 1 rising food collab on Google | Collab n° 1 des recherches en hausse sur Google |
+food-delivery | Domino's x Minecraft | x Minecraft Dungeons II | all | No. 2: gaming sells menus | N° 2 : le jeu vidéo vend des menus | trend:minecraft
+supplements | Magnesium | Magnesium Complex 8 (Toplux) | all | Most sold product on TikTok Shop US, 439,000 units (estimate) | Produit le plus vendu de TikTok Shop US, 439 000 unités (estimation) | trend:magnesium
+gym | Strength training = Musculation | the number of strength activities increasing by 50% | all | +50% on Strava, Gen Z more than doubled | +50 % sur Strava, plus du double chez la Gen Z | trend:strength-training
+gym | Hyrox | HYROX-labelled activities more than doubled | all | Activities more than doubled on Strava | Activités plus que doublées sur Strava | trend:hyrox
+sports | Walking = Marche | walks recorded on Strava increased 42% | all | +42% on Strava in a year | +42 % sur Strava en un an | trend:interval-walking
+sports | Running records = Records de course | Gen Z were more likely than any of their generational counterparts | young | Gen Z beats more personal bests than any other age | La Gen Z bat plus de records que les autres âges | trend:run-clubs
+wearables | Amazfit & Coros = Amazfit et Coros | COROS also emerged as the fastest-growing watch brands | all | Fastest-growing watches on Strava | Montres qui progressent le plus sur Strava |
+sleep | Cooling mattress topper = Surmatelas rafraîchissant | Bamboo Cooling Mattress Topper (BEDLORE) | all | $4.1M on TikTok Shop US (estimate) | 4,1 M$ sur TikTok Shop US (estimation) |
+sleep | Matching pyjamas = Pyjamas assortis | matching pjs for friends +340% | young | +340% searches on Pinterest | +340 % de recherches sur Pinterest |
+home-decor | Physical media on display = Vinyles et CD exposés | vinyl record turntable +165% | young | +165% clicks on turntables on Pinterest | +165 % de clics sur les platines sur Pinterest | trend:vinyl-records
+home-decor | Pond-side decor = Déco bord d'étang | ceramic lily pad tray +375% | young | Lily pad trays, +375% clicks on Pinterest | Plateaux nénuphar, +375 % de clics sur Pinterest |
+furniture | Plaid sofas = Canapés à carreaux | teal and yellow plaid sofa +840% | young | +840% clicks on Pinterest | +840 % de clics sur Pinterest | trend:sofas
+smart-home | Cordless stain cleaner = Détacheur sans fil | StainForce Cordless Stain Cleaner HX104 (Shark) | all | $3.7M on TikTok Shop US (estimate) | 3,7 M$ sur TikTok Shop US (estimation) |
+audio | Wired headphones = Écouteurs filaires | “wired headphones,” which increased by 361 percent | all | +361% searches on Depop | +361 % de recherches sur Depop |
+audio | CD & cassette players = Lecteurs CD et cassette | cd and cassette player +65% | young | +65% clicks on Pinterest | +65 % de clics sur Pinterest | trend:cd-players
+travel | Unplanned road trips = Road trips improvisés | unplanned adventure +395% | young | +395% saves on Pinterest | +395 % d'enregistrements sur Pinterest |
+live-events | World Cup 2026 = Coupe du monde 2026 | top trending search was for the FIFA World Cup | all | No. 1 rising search on Google in 2026 | N° 1 des recherches en hausse sur Google en 2026 |

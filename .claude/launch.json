@@ -4,15 +4,26 @@
     {
       "name": "api",
       "runtimeExecutable": "uv",
-      "runtimeArgs": ["--directory", "backend", "run", "uvicorn", "app.main:app", "--port", "8000"],
-      "port": 8000,
-      "url": "http://localhost:8000"
+      "runtimeArgs": [
+        "--directory",
+        "backend",
+        "run",
+        "uvicorn",
+        "app.main:app",
+        "--port",
+        "8477"
+      ],
+      "port": 8477
     },
     {
       "name": "web",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--dir", "web", "dev"],
-      "port": 3000
+      "runtimeArgs": [
+        "--dir",
+        "web",
+        "dev"
+      ],
+      "port": 5177
     }
   ]
 }

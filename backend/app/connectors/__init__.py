@@ -1,0 +1,57 @@
+"""Registry of every source, including the ones that cannot be automated, with the reason."""
+
+from app.connectors import bluesky, commerce, discovery, feeds, keyed, studies, wikimedia
+from app.connectors.base import Connector, Http, Result, SourceError
+
+C = Connector
+CONNECTORS: dict[str, Connector] = {c.id: c for c in [
+    C("wikimedia", "Wikipedia pageviews", "curiosity", "Daily public curiosity since 2023, in 6 languages", "Curiosité du public, jour par jour depuis 2023, en 6 langues",
+      "Official API, no key, CC0", "API officielle, sans clé, CC0", "Curiosity, not purchases. All ages. A language edition is not a country.",
+      "Mesure la curiosité, pas l'achat. Tous âges. Une édition linguistique n'est pas un pays.", "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/", 2, wikimedia.run),
+    C("bluesky", "Bluesky", "conversation", "Post rate, purchase intent, fatigue and tone", "Rythme des posts, intention d'achat, lassitude et tonalité",
+      "Public AppView API, no key", "API publique, sans clé", "Samples of 100 posts. Audience older and more tech-minded than Gen Z.",
+      "Échantillons de 100 posts. Audience plus âgée et plus tech que la Gen Z.", "https://docs.bsky.app/docs/api/app-bsky-feed-search-posts", 12, bluesky.run),
+    C("feeds", "Press & consultancies", "media", "36 feeds: McKinsey, Mintel, Pew, YPulse, Glossy, Retail Dive, Vogue, Hypebeast…", "36 flux : McKinsey, Mintel, Pew, YPulse, Glossy, Retail Dive, Vogue, Hypebeast…",
+      "Published RSS feeds", "Flux RSS publiés par les éditeurs", "Text as syndicated (often a summary). History starts at the first collection for most titles.",
+      "Texte tel que diffusé (souvent un résumé). L'historique commence à la première collecte pour la plupart des titres.", "https://www.rssboard.org/rss-specification", 3, feeds.run),
+    C("studies", "Studies on young consumers", "media", "Surveys and open-access papers about Gen Z, read in full", "Sondages et articles scientifiques sur la Gen Z, lus en entier",
+      "Public pages that allow it, PubMed Central open access", "Pages publiques qui l'autorisent, PubMed Central en libre accès", "Mostly US and UK samples. Beauty is the best covered; mobility and home are thinner.",
+      "Échantillons surtout américains et britanniques. La beauté est la mieux couverte ; la mobilité et la maison le sont moins.", "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/", 24 * 30, studies.run),
+    C("openfacts", "Open Food & Beauty Facts", "commerce", "New products on shelves, brands and countries", "Nouveaux produits en rayon, marques et pays",
+      "Open API, ODbL", "API ouverte, ODbL", "Volunteers scan the products: shows what is on sale, not how much is sold.",
+      "Produits scannés par des bénévoles : montre ce qui est en vente, pas combien s'en vend.", "https://openfoodfacts.github.io/openfoodfacts-server/api/", 72, commerce.run_openfacts),
+    C("appstore", "Apple charts", "commerce", "Daily top apps, songs and books in 6 markets", "Top du jour des apps, chansons et livres dans 6 marchés",
+      "Apple's public marketing feeds", "Flux marketing publics d'Apple", "Downloads rank, not usage or revenue. No archive: history builds from the first collection.",
+      "Classement de téléchargements, ni usage ni revenu. Pas d'archive : l'historique se construit dès la première collecte.", "https://rss.marketingtools.apple.com/", 12, commerce.run_appstore),
+    C("eurostat", "Eurostat", "official", "What 16-24s bought online in 35+ European countries", "Ce que les 16-24 ans ont acheté en ligne dans plus de 35 pays d'Europe",
+      "Official API, no key", "API officielle, sans clé", "Yearly. Broad categories.", "Annuel. Grandes catégories.", "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs", 24 * 30, commerce.run_eurostat),
+    C("bls", "US Bureau of Labor Statistics", "official", "Yearly spending of US households under 25", "Dépenses annuelles des ménages américains de moins de 25 ans",
+      "Official API, no key (25 calls/day)", "API officielle, sans clé (25 appels/jour)", "Yearly. Households, not individuals.", "Annuel. Ménages, pas individus.", "https://www.bls.gov/cex/", 24 * 30, commerce.run_bls),
+    C("discovery", "Wikipedia most-read by country", "discovery", "Most-read games, films and series of the day, and rising subjects outside the watchlist, in 8 countries", "Jeux, films et séries les plus lus du jour, et sujets qui montent hors de la liste suivie, dans 8 pays",
+      "Official API, no key, CC0", "API officielle, sans clé, CC0", "Only subjects with an article.", "Seulement les sujets qui ont un article.", "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/", 24, discovery.run),
+    C("google_trending", "Google Trends: trending now", "discovery", "Searches surging today in 6 countries", "Recherches en forte hausse aujourd'hui dans 6 pays",
+      "Google's public RSS feed", "Flux RSS public de Google", "About ten searches per country. No history per product: use the CSV import for that.",
+      "Une dizaine de recherches par pays. Pas d'historique par produit : passer par l'import CSV.", "https://trends.google.com/trending", 6, discovery.run_google),
+    C("youtube", "YouTube Data API", "conversation", "Views of recent videos per trend", "Vues des vidéos récentes par tendance", "Free Google Cloud key", "Clé Google Cloud gratuite",
+      "10,000 units/day: about 90 trends per day.", "10 000 unités/jour : environ 90 tendances par jour.", "https://developers.google.com/youtube/v3", 24, keyed.run_youtube, ("youtube_api_key",)),
+    C("reddit", "Reddit Data API", "conversation", "Discussions, recommendations, frustrations", "Discussions, recommandations, frustrations", "Free app credentials, approved by Reddit", "Identifiants gratuits, soumis à l'accord de Reddit",
+      "Reddit forbids unauthenticated collection; its JSON pages answer 403.", "Reddit interdit la collecte non authentifiée ; ses pages JSON répondent 403.", "https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki", 24, keyed.run_reddit, ("reddit_client_id", "reddit_client_secret")),
+    C("ebay", "eBay Browse API", "commerce", "Live listings and median price", "Annonces en ligne et prix médian", "Free developer account", "Compte développeur gratuit",
+      "Supply and asking price, not sales.", "Offre et prix demandé, pas les ventes.", "https://developer.ebay.com/api-docs/buy/browse/overview.html", 24, keyed.run_ebay, ("ebay_client_id", "ebay_client_secret")),
+    C("google_trends", "Google Trends (per product)", "curiosity", "Search interest over time, by country", "Intérêt de recherche dans le temps, par pays", "CSV export from the website", "Export CSV depuis le site",
+      "Index 0-100, not volumes.", "Indice 0-100, pas des volumes.", "https://trends.google.com/trends/explore", 0,
+      blocked="The official API is in closed alpha. Import the CSV that the website lets you download.", blocked_fr="L'API officielle est en alpha fermée. Importe le CSV que le site permet de télécharger."),
+    C("tiktok", "TikTok", "conversation", "Views per hashtag", "Vues par hashtag", "CSV import", "Import CSV", "No purchase signal.", "Aucun signal d'achat.", "https://ads.tiktok.com/business/creativecenter", 0,
+      blocked="The Research API is reserved for approved non-profit researchers, and the terms forbid scraping. Import figures noted in Creative Center as CSV.",
+      blocked_fr="L'API Research est réservée aux chercheurs agréés à but non lucratif et les conditions interdisent le scraping. Importe en CSV les chiffres relevés dans Creative Center."),
+    C("tiktok_shop", "TikTok Shop", "commerce", "Units sold per product", "Unités vendues par produit", "CSV import", "Import CSV", "Only your own shop, or a licensed provider.", "Seulement ta propre boutique, ou un fournisseur sous licence.", "https://partner.tiktokshop.com/", 0,
+      blocked="The Partner API only opens a seller's own shop. Import a CSV from your seller account or from a licensed provider.",
+      blocked_fr="L'API Partner n'ouvre que la boutique du vendeur lui-même. Importe un CSV de ton compte vendeur ou d'un fournisseur sous licence."),
+    C("instagram", "Instagram", "conversation", "Hashtag activity", "Activité des hashtags", "Not available", "Indisponible", "", "", "https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/hashtag-search", 0,
+      blocked="Hashtag search requires a reviewed business app and is capped at 30 hashtags a week: too few for a market view.",
+      blocked_fr="La recherche de hashtags exige une app business validée et plafonne à 30 hashtags par semaine : trop peu pour une vue marché."),
+    C("import", "Studies & sales files", "media", "Your licensed studies (Euromonitor, NielsenIQ, Bain…) and sales", "Tes études sous licence (Euromonitor, NielsenIQ, Bain…) et tes ventes", "Upload", "Dépôt de fichier",
+      "Stays on this Mac.", "Reste sur ce Mac.", "", 0, blocked="These publishers sell their studies: drop in the files you have the right to use.", blocked_fr="Ces éditeurs vendent leurs études : dépose les fichiers que tu as le droit d'utiliser."),
+]}  # fmt: skip
+
+__all__ = ["CONNECTORS", "Connector", "Http", "Result", "SourceError"]

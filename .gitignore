@@ -5,19 +5,20 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Node / Next
+# Frontend and Mac app builds
 node_modules/
-.next/
-out/
-*.tsbuildinfo
-next-env.d.ts
+web/dist/
+mac/build/
 
-# Data built locally (embeddings are rebuilt on first start)
-data/index/
+# Collected data and downloaded models (rebuilt by the app)
+/data/
 
 # Env & OS
 .env
 .env.*
 !.env.example
 .DS_Store
+
+# Claude Code: local settings and third-party skills
 .claude/settings.local.json
+.claude/skills/

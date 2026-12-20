@@ -1,0 +1,186 @@
+# Public pages about young consumers, read in full. url | publisher | sector | language
+https://www.askattest.com/blog/research/gen-z-beauty-trends | Attest | beauty | en
+https://beautymatter.com/articles/teen-beauty-spending-rebounds-in-the-us | BeautyMatter | beauty | en
+https://beautymatter.com/articles/7-things-beauty-marketing-believes-but-data-says-otherwise | BeautyMatter | beauty | en
+https://www.ipsos.com/fr-fr/beaute-parfum-la-generation-z-redefinit-les-codes | Ipsos | beauty | fr
+https://supergabeauty.com/2025/11/26/beaute-comprendre-les-habitudes-skincare-des-consommatrices-de-la-gen-z/ | Superga Beauty & Appinio | beauty | fr
+https://www.nouvelles-esthetiques.com/articles/tendances/skincare-quelles-sont-les-attentes-de-la-gen-z-4435 | Les Nouvelles Esthétiques | beauty | fr
+https://www.yipitdata.com/resources/beauty-1h-2026-recap | YipitData | beauty | en
+https://www.zenoti.com/thecheckin/beauty-budget-breakdown-report | Zenoti | beauty | en
+https://cosmeticsbusiness.com/gen-z-teen-beauty-spending-elf-sephora-piper-sadler | Cosmetics Business | beauty | en
+https://cosmeticsbusiness.com/cult-beauty-skin-care-guide-genz-genalpha-tweens-use-retinol | Cosmetics Business | beauty | en
+https://news.northwestern.edu/stories/2025/06/tiktok-teen-skin-care-routines-are-harmful | Northwestern University | beauty | en
+https://www.emjreviews.com/dermatology/news/tiktok-skin-care-routines-allergen-and-ingredient-risks/ | European Medical Journal | beauty | en
+https://www.glossy.co/pop/inside-the-gen-z-gen-alpha-hair-perfume-and-body-mist-explosion/ | Glossy | beauty | en
+https://www.personalcareinsights.com/news/olive-young-k-beauty-trends.html | Personal Care Insights | beauty | en
+https://www.personalcareinsights.com/news/pinterest-mens-grooming-search-trends.html | Personal Care Insights | beauty | en
+https://playbookofbeauty.com/women-gen-z-are-the-biggest-buyers-of-k-beauty-online/ | Playbook of Beauty | beauty | en
+https://www.opeepl.com/blog/gen-z-insights-5-key-trends-in-personal-care-and-cosmetics | Opeepl | beauty | en
+https://www.ypulse.com/newsfeed/2026/01/14/mens-makeup-is-going-mainstream-with-gen-z-is-driving-the-shift/ | YPulse | beauty | en
+https://morningconsult.com/articles/gen-z-and-the-beauty-industry-brand-data-and-audience-behaviors | Morning Consult | beauty | en
+https://www.socialrama.fr/etudes-kolsquare-sur-tiktok-la-beaute-gagne-en-volume-mais-perd-en-valeur-media-au-s1-2026/ | Socialrama | beauty | fr
+https://www.aad.org/news/survey-gen-z-sunburned | American Academy of Dermatology | beauty | en
+https://britishbeautycouncil.com/gen-zs-manifesto-for-change-calls-beauty-brands-to-take-action-on-sustainability/ | British Beauty Council | beauty | en
+https://theindustry.beauty/84-of-gen-z-want-sustainable-beauty-but-recycling-habits-fall-short/ | TheIndustry.beauty | beauty | en
+https://www.seattletimes.com/nation-world/what-gen-z-gets-wrong-about-sunscreen/ | The Seattle Times | beauty | en
+https://fashionunited.com/news/fashion/gen-z-is-driving-secondhand-growth-but-poor-returns-are-costing-brands-loyalty/2026052872620 | FashionUnited | fashion | en
+https://fashionunited.com/news/fashion/gen-z-pave-the-way-for-resale-fashion-going-mainstream-in-the-us/2025092968462 | FashionUnited | fashion | en
+https://fashionunited.fr/actualite/mode/seconde-main-marques-patrimoniales-streetwear-ce-que-les-francais-acheteront-en-2027/2026110943511 | FashionUnited | fashion | fr
+https://wwd.com/sourcing-journal/sj-denim/gen-z-shopping-habits-divide-between-basics-temu-1239499253/ | Sourcing Journal | fashion | en
+https://france-jeunes.net/actualites/moins-fete-comment-1825-ans-arbitrent-leur-budget-2026/ | France-Jeunes | fashion | fr
+https://www.esteval.fr/article.48876.etudes-noel-48-pourcents-de-la-gen-z-envisage-d-offrir-un-cadeau-de-seconde-main | Esteval (YouGov, Vinted) | fashion | fr
+https://www.ecommercemag.fr/ecommerce-green-1346/developpement-durable-2323/seconde-main-la-revente-simpose-comme-un-pilier-du-pouvoir-dachat-60422 | E-commerce Mag | fashion | fr
+https://tastewise.io/blog/gen-z-beverage-trends | Tastewise | food | en
+https://www.beveragedaily.com/Article/2026/09/18/understanding-foods-most-influential-generation/ | BeverageDaily | food | en
+https://newconsumer.com/wp-content/uploads/2026/03/Consumer-Trends-2026-Food-Beverage.pdf | The New Consumer & Coefficient | food | en
+https://finance.yahoo.com/economy/articles/gen-z-swapping-bar-tabs-183000743.html | Yahoo Finance | wellness | en
+https://www.inkl.com/news/gen-z-is-trading-bar-tabs-for-gym-memberships | Inkl | wellness | en
+https://www.tggplc.com/media/uaon4eru/gen-z-fitness-pulse-report-final-press-release.pdf | The Gym Group | wellness | en
+https://whatstrending.com/gen-z-is-spending-on-living-longer-and-going-out-less/ | What's Trending | wellness | en
+https://fortune.com/well/article/gym-use-increase-pandemic-gen-z | Fortune | wellness | en
+https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/ | Pew Research Center | tech | en
+https://chatmaxima.com/blog/gen-z-ai-chatbots-pew-research-2026/ | ChatMaxima | tech | en
+https://theharrispoll.com/wp-content/uploads/2026/10/The-Rise-of-Kidulting-Report-October-2026.pdf | The Harris Poll | play | en
+https://fortune.com/2026/10/20/millennials-kidulting-harris-poll-nostalgia-blind-box-arcade-claw/ | Fortune | play | en
+https://www.interiordaily.com/article/9873487/gen-z-furniture-shoppers-focus-on-needs-amid-financial-pressures/ | InteriorDaily | home | en
+https://designnewsnow.com/is-resale-the-future-of-home-furnishings-retail/ | Design News Now | home | en
+https://recommercereport.com/ | OfferUp | home | en
+https://www.emarketer.com/content/gen-zers-say-they-re-pulling-back-tiktok-shop | EMARKETER | apps | en
+https://www.mdpi.com/0718-1876/21/5/132 | JTAER (MDPI) | apps | en
+https://internetretailing.net/the-psychology-of-tiktok-why-social-commerce-feels-irresistible-to-gen-z-shoppers/ | InternetRetailing | apps | en
+https://shopappy.com/consumer-trends/gen-z-millennial/gen-z-social-commerce | Shopappy | apps | en
+https://homenewsnow.com/blog/2026/09/11/latest-consumer-insights-now-research-on-furniture-shopping-focuses-on-gen-z-shopper/ | Home News Now | home | en
+https://www.apartments.com/blog/how-gen-z-renters-are-changing-the-rental-landscape | Apartments.com | home | en
+https://lightingnewsnow.com/2026/09/13/what-drives-gen-z-to-shop-for-home-furnishings/ | Lighting News Now | home | en
+https://instreamly.com/posts/gen-z-gamers-statistics-trends-and-what-brands-need-to-know/ | inStreamly | play | en
+https://www.thestatesman.com/entertainment/gen-z-socialising-video-games-future-of-entertainment-gaming-trends-1503597669.html | The Statesman | play | en
+https://www.netnewsledger.com/2026/10/13/gen-z-leads-some-digital-habits-millennials-are-hardly-logging-off/ | NetNewsLedger (Deloitte) | play | en
+https://fortune.com/2026/02/24/gen-z-resurrects-analog-economy-music-print-book-vinyl-concerts/ | Fortune | play | en
+https://www.bookishelf.com/gen-z-reading-statistics/ | Bookishelf (Pew, BLS) | play | en
+https://www.usnews.com/news/national-news/articles/2026-12-14/biggest-trends-in-2026-holiday-shopping-higher-spending-younger-shoppers-and-ai-help | U.S. News | apps | en
+https://www.numerator.com/resources/blog/buy-now-pay-later-holiday-spending/ | Numerator | apps | en
+https://mynbc15.com/news/nation-world/report-38-of-buy-now-pay-later-holiday-shoppers-expect-to-fall-short-on-payments-credit-cards | NBC 15 (NerdWallet) | apps | en
+https://scholarshipowl.com/blog/student-life/gen-z-holiday-spending-survey-53-of-students-say-finances-are-tighter-in-2026/ | ScholarshipOwl | apps | en
+https://www.opinion-way.com/fr/publications/les-consommateurs-de-demain-2026-23234/ | OpinionWay | apps | fr
+https://www.univers-habitat.eu/blanc-brun/2026/04/29/le-parcours-dachat-des-jeunes-integre-maintenant-tiktok-et-lia-dapres-orisha/ | Univers Habitat (OpinionWay) | apps | fr
+https://jai-un-pote-dans-la.com/etude-parcours-achat-genz-social-media-tiktok-chatgpt/ | J'ai un pote dans la com (OpinionWay) | apps | fr
+https://habitat.zepros.fr/actus/achats-jeunes-accros-reseaux | Zepros (OpinionWay) | apps | fr
+https://www.decadirect.org/articles/unpacking-teen-trends-fall-2026-taking-stock-with-teens-survey | DECA & Piper Sandler | fashion | en
+https://sgbonline.com/piper-sandlers-taking-stock-with-teens-becomes-an-annual-event/ | SGB Media | fashion | en
+https://www.cnbc.com/2026/10/13/vans-rising-popularity-should-boost-owners-stock-piper-sandler-says.html | CNBC (Piper Sandler) | fashion | en
+https://www.snackshow.com/content/dam/sitebuilder/ref/sandwich-and-parizza/pdf/2026/presse/CP-Speak-Snacking-Snack-Show-2026.pdf.coredownload.740076203.pdf | Speak Snacking (Strateg'eat) | food | fr
+https://revue-sesame-inrae.fr/les-jeunes-et-lalimentation-quoi-de-neuf-docteur/ | Revue Sesame (INRAE) | food | fr
+https://www.nutrimedia.info/news/que-mange-la-generation-alpha/ | Nutrimedia | food | fr
+https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/ | MIT Technology Review | tech | en
+https://www.euronews.com/next/2026/08/24/from-ipods-to-wired-headphones-why-more-gen-zers-are-picking-retro-tech | Euronews | tech | en
+https://www.newbeauty.com/view/are-nails-the-new-lipstick-effect | NewBeauty | beauty | en
+https://www.cosmeticsandtoiletries.com/home/news/22941294/obsessed-with-nail-care-a-timeless-consumer-beauty-fave | Cosmetics & Toiletries | beauty | en
+https://www.marieclaire.com/beauty/nails/press-on-nails-fashion-accessory-2026-trend/ | Marie Claire | beauty | en
+https://www.dentistrytoday.com/gen-z-leads-rise-in-oral-health-awareness/ | Dentistry Today (Delta Dental) | beauty | en
+https://deltadentaltn.com/hubfs/DDPA%202026%20State%20of%20Americas%20Oral%20Health%20and%20Wellness%20Report_Final.pdf | Delta Dental | beauty | en
+https://glance.eyesoneyecare.com/stories/2025-12-03/cli-publishes-full-report-on-generational-contact-lens-and-eyewear-preferences/ | Contact Lens Institute | fashion | en
+https://yougov.com/en-us/articles/54374-nike-leads-us-fashion-brand-consideration-as-skechers-gains-ground | YouGov | fashion | en
+https://sneakerfreaker.com/news/gen-z-nike-new-balance-adidas-favourite-brand-explained | Sneaker Freaker | fashion | en
+https://sgbonline.com/piper-sandler-teen-survey-finds-on-overtaking-hoka-in-popularity-nikes-erosion-stabilizing/ | SGB Media | fashion | en
+https://gjepc.org/solitaire/de-beers-report-finds-gen-z-driving-diamond-demandde-beers-shares-latest-research-on-us-consumer-trends/ | De Beers | fashion | en
+https://fortune.com/2025/11/18/gen-z-millennials-choose-lab-grown-diamonds-over-natural-mckinsey-study/ | Fortune (McKinsey) | fashion | en
+https://www.confectionerynews.com/Article/2026/04/20/gen-z-sweet-snacking-trends-consumption-flavours-and-habits/ | ConfectioneryNews | food | en
+https://www.foodnavigator.com/Article/2026/08/26/what-confectionery-brands-need-to-know-about-gen-z/ | FoodNavigator | food | en
+https://talkerresearch.com/gen-z-has-the-biggest-sweet-tooth-of-any-generation/ | Talker Research | food | en
+https://convenience.org/stay-current/news/2026/may/22/sweets-snacks-2026-how-to-target-gen-z-shoppers | NACS | food | en
+https://www.tastingtable.com/2155579/why-younger-generations-love-iced-coffee/ | Tasting Table (NCA) | food | en
+https://www.worldcoffeeportal.com/analysis/ecs-coho-2026-insights-five-dos-and-donts-to-engage-gen-z-coffee-consumers/ | World Coffee Portal | food | en
+https://canadiangrocer.com/why-gen-z-wont-give-iced-coffee-even-dead-winter | Canadian Grocer | food | en
+https://yougov.com/en-gb/articles/55399-how-gen-z-consumers-eat-out-in-2026-attitudes-restaurant-types-and-discovery-drivers | YouGov | food | en
+https://fortune.com/2026/07/30/does-gen-z-hate-capitalism-yelp-tiktok-lines-vibes/ | Fortune (Yelp) | food | en
+https://pro.morningconsult.com/analysis/gen-z-restaurant-research | Morning Consult | food | en
+https://www.euromonitor.com/article/chart-of-the-month-re-defining-convenience-in-consumer-foodservice | Euromonitor | food | en
+https://www.greenqueen.com.hk/number-of-vegans-percentage-uk-gen-z-men-meat-diet/ | Green Queen (Finder) | food | en
+https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-03/Ipsos%20and%20PBFIA_Gen%20Z%20and%20the%20Plant-Powered%20Plate.pdf | Ipsos | food | en
+https://www.chase.com/personal/auto/electric-vehicles/articles/technology/why-gen-z-may-turn-to-electric-vehicles | Chase (Snap, Havas) | mobility | en
+https://www.aol.com/articles/69-gen-z-buyers-consider-123000366.html | Cox Automotive | mobility | en
+https://news.mazdausa.com/2026-05-18-Mazda-Data-Shows-Gen-Z-Prioritizes-Vehicle-Ownership-Over-Homeownership | Mazda | mobility | en
+https://theshopmag.com/gen-z-on-the-move-younger-people-driving-more-embracing-mobility/ | Enterprise Mobility | mobility | en
+https://www.autoconnectedcar.com/2025/10/gen-z-is-driving-more-than-last-year-but-still-use-mass-transit-ride-hailing-micromobility | AutoConnectedCar | mobility | en
+https://www.williamblair.com/Insights/The-Rise-of-Micromobility-Among-Younger-Consumers | William Blair | mobility | en
+https://www.bikeradar.com/news/ebikes-are-growing-in-popularity | BikeRadar | mobility | en
+https://luminatedata.com/wp-content/uploads/2026/06/RETRO-REVIVAL_Final_060226.pdf | Luminate | tech | en
+https://www.futuresource-consulting.com/the-source/industry-pulse/from-tiktok-discovery-to-vinyl-revival-gen-z-is-reshaping-the-conventional-soundscape-audio-tech-lifestyles/ | Futuresource | tech | en
+https://mixmag.net/amp/gen-z-vinyl-resurgence-report-records-habits-records | Mixmag (Vinyl Alliance) | play | en
+https://www.scrippsnews.com/life/the-pandemic-plant-craze-has-cooled-but-americans-arent-giving-up-on-greenery | Scripps News | home | en
+https://theshelbyreport.com/2026/09/29/nfra-air-fryers-driving-frozen-food-buying-but-packaging-gaps-remain/ | NFRA | home | en
+https://period.org/uploads/2025-State-of-the-Period-Study.pdf | PERIOD. | wellness | en
+https://hsph.harvard.edu/research/apple-womens-health-study/study-updates/menstrual-hygiene-products-pads-and-tampons-are-the-go-to-choice | Harvard (Apple Women's Health Study) | wellness | en
+https://www.lunette.com/blogs/news/going-with-the-flow-gen-z-vs-millennials | Lunette | wellness | en
+https://fashionunited.uk/news/fashion/why-grandma-hobbies-are-on-the-rise-among-young-consumers/2026072489300 | FashionUnited (Mintel) | play | en
+https://www.axios.com/2026/11/28/holiday-season-grandma-core-arts-crafts-hobbies-gen-z | Axios | play | en
+https://fortune.com/2026/03/09/what-are-grandma-hobbies-gen-z-analog-bird-watching-needlepoint-like-video-games-real-life/ | Fortune | play | en
+https://rockhealth.com/?p=41500 | Rock Health | tech | en
+https://www.skyscanner.net/news/gen-z-travel-statistics | Skyscanner | play | en
+https://stacker.com/stories/travel/lore-tripping-skillcations-5-gen-z-travel-trends-watch-2027 | Stacker (EF Ultimate Break) | play | en
+https://theharrispoll.com/wp-content/uploads/2026/07/2026-The-State-of-Pets-July-2026.pdf | The Harris Poll | home | en
+https://www.petfoodindustry.com/pet-food-market/market-trends-and-reports/news/15741428/report-pet-ownership-expands-as-gen-z-shifts-trends | Petfood Industry (APPA) | home | en
+https://civicscience.com/?p=38874 | CivicScience | fashion | en
+https://www.bcg.com/publications/2025/walk-lounge-sweat-how-the-generations-are-redefining-activewear | BCG | fashion | en
+https://www.futuresource-consulting.com/the-source/industry-pulse/headphones-market-expands-with-a-growing-repair-culture-multi-device-ownership-and-feature-upgrades/ | Futuresource | tech | en
+https://twice.com/blog/executive-insight/tws-and-headphones-rethinking-consumer-preferences-and-longevity | TWICE (Futuresource) | tech | en
+https://civicscience.com/?p=24557 | CivicScience | tech | en
+https://www.soundguys.com/gen-z-listens-to-four-hours-of-audio-a-day-and-honestly-same-140313/ | SoundGuys | tech | en
+https://pro.morningconsult.com/analysis/smart-home-tech-consumer-preferences | Morning Consult | tech | en
+https://www.cepro.com/news/how-we-home-explores-current-state-of-smart-home-adoption-among-homeowners/624086 | CE Pro (Vivint) | tech | en
+https://news.samsung.com/us/samsung-study-8-in-10-gen-alphas-want-smart-home-actually-act-smart/ | Samsung | tech | en
+https://yougov.com/articles/54586-asian-aspirations-in-europe-why-shoppers-are-looking-east-and-what-it-means-for-fmcg-and-retail | YouGov | food | en
+https://nextshark.com/gen-z-japanese-korean-food-popularity | NextShark | food | en
+https://pr.timesofsandiego.com/article/Tastewise-reveals-the-five-emerging-food-trends-fueling-Gen-Zs-appetite/6a256c29e80eb70d15dfa8b4 | Tastewise | food | en
+https://asianews.network/gen-z-drives-americas-love-for-filipino-food-data-shows/ | Asia News Network | food | en
+https://amerisleep.com/blog/rise-of-sleepmaxxing/ | Amerisleep | wellness | en
+https://aasm.org/scrolling-for-sleep-the-social-media-trends-impacting-americans-sleep-habits/ | AASM | wellness | en
+https://fortune.com/2026/05/19/coach-handbags-comeback-millennials-gen-z/ | Fortune | fashion | en
+https://fortune.com/2026/05/07/gen-z-coach-expressive-luxury-tapestry-earnings-aspirational-approachable/ | Fortune (Tapestry) | fashion | en
+https://www.personalcareinsights.com/news/gen-z-fragrance-trends.html | Personal Care Insights (Unilever) | beauty | en
+https://www.circana.com/post/gen-z-accounts-for-the-highest-bump-in-fragrance-usage-circana-reports | Circana | beauty | en
+https://www.personalcareinsights.com/special-reports/home-fragrance-performance-wellness-sustainability.html | Personal Care Insights | home | en
+https://lautomobiliste.fr/10/11/2026/jeunes-transport-commun-voiture-ademe-2026/ | L'Automobiliste (ADEME) | mobility | fr
+https://www.jean-jaures.org/publication/dans-la-france-du-velo-a-assistance-electrique/ | Fondation Jean-Jaurès (Ifop) | mobility | fr
+https://www.elle.be/fr/483709-la-gen-z-achete-plus-souvent-mais-veut-payer-moins-cher.html | ELLE Belgique (McKinsey, BoF) | fashion | fr
+https://fashionunited.fr/actualite/business/radiographie-dun-marche-en-crise-baisse-des-depenses-recul-de-shein-et-triomphe-de-la-seconde-main/2026100143181 | FashionUnited (Joko) | fashion | fr
+https://paperjam.lu/article/la-seconde-main-nouveau-luxe-a-la-mode-pour-la-genz | Paperjam (BCG, Vestiaire) | fashion | fr
+https://blog.duolingo.com/never-too-late-to-learn | Duolingo | apps | en
+https://fortune.com/2026/10/01/gen-z-ai-learning-struggle-to-apply-survey/ | Fortune (Preply) | apps | en
+https://www.babbel.com/press/en-us/releases/gen-z-real-fluency-over-ai-shortcuts | Babbel | apps | en
+https://civicscience.com/gen-z-houseplant-ownership-stems-from-the-desire-to-care-for-something-alive/ | CivicScience | home | en
+https://www.trees.com/gen-z-bought-houseplants-to-improve-mental-health-during-pandemic-stress-and-dead-plants-result-instead | Trees.com | home | en
+# Year-end and quarterly rankings: what is sold, searched and worn at the end of 2026. Most cover all ages; the product says so.
+https://www.retaildive.com/news/teen-spending-grows-trade-athletic-apparel-fashion-piper-sandler/833565/ | Retail Dive (Piper Sandler) | fashion | en
+https://onpoint4gamers.com/xbox-series-sales-up-147-november-circana-gta-6-biggest-launch/ | OnPoint4Gamers (Circana) | play | en
+https://pro-gamer.gg/gta-6-zelda-circana-record-2026/ | Pro-Gamer (Circana) | play | en
+https://www.androidauthority.com/google-year-in-search-2026-3742812/ | Android Authority (Google) | play | en
+https://searchengineland.com/google-top-trending-searches-2026-503854 | Search Engine Land (Google) | food | en
+https://www.fastmoss.com/blog/best-selling-tiktok-shop-products-us-q3-2026/ | FastMoss (TikTok Shop US) | beauty | en
+https://tiktokshoptrendingproducts.com/tiktok-shop-wrapped-2026/ | TikTok Shop recap | apps | en
+https://macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026 | MacRumors (Apple) | apps | en
+https://iphonesoft.fr/2026/12/09/apple-apps-jeux-plus-telecharges-2026-france | iPhoneSoft (Apple) | apps | fr
+https://hypebae.com/2026/10/lyst-index-hottest-brands-items-products-q3-prada-balenciaga-cos-free-people-chanel-ballet-flats | Hypebae (Lyst) | fashion | en
+https://www.prnewswire.com/news-releases/stockxs-latest-big-facts-report-spotlights-the-trends-that-defined-2026-offers-a-preview-of-the-products-set-to-dominate-this-holiday-season-302937751.html | StockX | fashion | en
+https://www.prnewswire.com/news-releases/stockx-drops-latest-big-facts-report-revealing-gains-from-jordan-a-supreme-comeback-and-soaring-trading-card-prices-302849175.html | StockX | fashion | en
+https://press.strava.com/articles/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health | Strava | wellness | en
+https://newsroom.pinterest.com/news/pinterest-predicts-2027/ | Pinterest | home | en
+https://www.projectxparis.com/en/blogs/le-radar/spotify-wrapped-2026-jul-n-1-en-france-le-classement-complet | Project X Paris (Spotify) | play | en
+https://thesmudgereport.com/depop-forecasts-intellectual-suburbia-everyday-pageantry-ironic-charm-and-rehearsed-ease-for-2027/ | The Smudge Report (Depop) | fashion | en
+https://vintanalytics.com/vinted-resale-report-2026/ | Vintanalytics (Vinted) | fashion | en
+https://themodems.com/fashion/vinted-us-resale-market-share-consumer-edge-2026/ | The Modems (Consumer Edge) | fashion | en
+https://tropesmith.com/booktok-books/ | Tropesmith (BookTok) | play | en
+https://www.kobo.com/blog/the-best-of-booktok-of-2026 | Kobo | play | en
+https://tastewise.io/blog/social-media-food-trends | Tastewise | food | en
+https://corporate.visa.com/en/sites/visa-perspectives/trends-insights/gen-z-holiday-shopping-habits-ai.html | Visa | apps | en
+https://notre-siecle.com/noel-2026-met-les-finances-des-jeunes-francais-a-rude-epreuve/ | Notre-Siècle (Selvitys, Plum) | apps | fr
+https://www.economiematin.fr/noel-2026-budget-jeunes-facture-energie | Économie Matin (Odoxa) | apps | fr
+https://comarketing-news.fr/noel-2026-cinq-profils-dacheteurs-cinq-facons-de-consommer/ | Comarketing (OpinionWay) | apps | fr
+https://refrance.fr/noel-2026-un-parent-sur-trois-reduit-son-budget-cadeaux-pour-les-ados/ | Refrance (Pixpay) | apps | fr
+https://fortune.com/2026/09/16/gen-z-analog-gifts-christmas-holidays/ | Fortune (PwC) | play | en
+https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/ | Pew Research Center | apps | en
+https://www.pewresearch.org/internet/2026/04/15/teens-experiences-on-tiktok-instagram-and-snapchat/ | Pew Research Center | apps | en
+https://www.lafinancepourtous.com/2026/03/16/budget-les-depenses-contraintes-des-francais-continuent-daugmenter-en-2026/ | La finance pour tous (CSA, Lesfurets) | apps | fr
+https://presseagence.fr/paris-budget-des-jeunes-lepargne-estivale-sacrifiee-sur-lautel-des-loisirs-et-des-sorties/ | Presse Agence (Plum) | apps | fr
+https://www.economiematin.fr/un-jeune-sur-deux-pret-a-ne-rien-depenser-pour-economiser-293-euros | Économie Matin | apps | fr
+https://finyear.com/etude-les-jeunes-et-la-fomo-3-sur-4-depensent-par-peur-de-passer-a-cote-dun-momen | Finyear (Plum) | apps | fr

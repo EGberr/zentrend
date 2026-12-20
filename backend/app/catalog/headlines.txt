@@ -1,0 +1,61 @@
+# The figure shown first for a category. Chosen by hand, checked by code: it is displayed only while the exact words
+# are still in the collected source, with its publisher, date and link.
+# category | figure | words to find in the source | what it measures (en) | (fr)
+skincare | 30% | - CeraVe 30% | of US teen girls put CeraVe first, ahead of The Ordinary and rhode | des adolescentes américaines mettent CeraVe en premier, devant The Ordinary et rhode
+makeup | 33% | remains the No. 1 cosmetics brand at 33% mindshare | of US teen girls name e.l.f. as their favourite make-up | des adolescentes américaines citent e.l.f. comme maquillage préféré
+fragrance | 77% | 77% of teen girls and 51% of teen boys wear fragrance every day | of US teen girls wear fragrance every day, and 51% of boys | des adolescentes américaines se parfument chaque jour, et 51 % des garçons
+haircare | +10% | led by hair care, which grew 10% | on hair care in a year, the fastest-growing beauty budget of US teen girls | sur les cheveux en un an, le budget beauté qui monte le plus chez les adolescentes américaines
+mens-grooming | 95% | 95 % des jeunes hommes de 18 à 25 ans se parfument | of French men aged 18 to 25 wear fragrance | des Français de 18 à 25 ans se parfument
+oral-care | 81% | 81%) of Gen Z respondents agree that protecting oral health | of Gen Z link oral health to mental health, up from 73% | de la Gen Z relient santé des dents et santé mentale, contre 73 % un an avant
+clothing | 44% | 44 % de la Gen Z américaine découvre quotidiennement de nouvelles marques | of American Gen Z discover new brands on social media every day | de la Gen Z américaine découvre chaque jour des marques sur les réseaux
+secondhand | 57% | 57.4 percent of Gen Z respondents bought secondhand or resale online | bought second-hand online in the past 12 months | ont acheté de la seconde main en ligne en 12 mois
+sneakers | 45% | with Nike accounting for 45% of the overall share | of US teens name Nike first, and it is slipping while On rises | des ados américains citent Nike en premier, en recul pendant que On monte
+jewelry | 23% | just under a quarter (23% | of US natural diamond purchases now come from Gen Z | des achats de diamants naturels aux États-Unis viennent de la Gen Z
+bags | 60% | with 60% calling it their favorite brand | of US teen girls say Coach is their favourite bag, against 43% a year ago | des adolescentes américaines préfèrent les sacs Coach, contre 43 % un an plus tôt
+eyewear | 35% | proportion of Gen Z (35%) versus Millennials (43%) preferring contact lenses | of Gen Z prefer contact lenses to glasses, 43% of millennials | de la Gen Z préfère les lentilles aux lunettes, 43 % des millennials
+activewear | 29% | saw their fashion share decline to 29% from 32% last year | of US teens still put Nike, Adidas or Lululemon first in fashion, against 44% three years ago | des ados américains mettent encore Nike, Adidas ou Lululemon en premier, contre 44 % il y a trois ans
+energy-drinks | +11% | Energy drink rose 11.2% year on year | more Gen Z drink posts name energy drinks than a year ago | de publications boissons de la Gen Z citent l'energy drink en un an
+plant-based | 13% | one in eight Gen Z respondents (13%) said they plan to follow a plant-based diet | of British Gen Z planned a plant-based diet for 2026 | de la Gen Z britannique prévoyait de manger végétal en 2026
+coffee-matcha | 74% | 74% of US Gen Z consumers ordered iced coffee | of US Gen Z ordered an iced coffee in a coffee shop in 2025 | de la Gen Z américaine a commandé un café glacé en 2025
+snacks | 72% | 72% consuming between one and six treats a day | of US Gen Z eat one to six sweet treats a day | de la Gen Z américaine mange de une à six douceurs par jour
+sweets | 55% | 55% preferring candy compared with 53% | of Gen Z prefer candy, 53% chocolate bars | de la Gen Z préfère les bonbons, 53 % les barres chocolatées
+asian-food | +50% | surged by 50 percent over the past year | demand for Filipino food in a year, driven by US Gen Z | de demande de cuisine philippine en un an, portée par la Gen Z américaine
+alcohol | 39% | 39% of Gen Z said they intended to stay completely dry | of US Gen Z planned to stay dry for the whole of 2025 | de la Gen Z américaine prévoyait de ne pas boire du tout en 2025
+food-delivery | 78% | 78% of Gen Zers purchase takeaway food | of Gen Z buy takeaway every week, 68% have food delivered | de la Gen Z achète à emporter chaque semaine, 68 % se font livrer
+functional-drinks | 80% | 80% of Gen Z consume functional beverages at least every two weeks | of Gen Z have a functional drink every two weeks, 40% alcohol | de la Gen Z boit du fonctionnel toutes les deux semaines, 40 % de l'alcool
+smartphones | 87% | 87 percent of teens reporting they own an iPhone | of US teens own an iPhone | des ados américains ont un iPhone
+audio | +361% | “wired headphones,” which increased by 361 percent | Depop searches for wired headphones in a year | de recherches d'écouteurs filaires sur Depop en un an
+gaming-hardware | +56% | Overall hardware spending hit $1.1 billion, up 56% | US console spending in November, the month GTA VI came out | de dépenses en consoles aux États-Unis en novembre, le mois de GTA VI
+wearables | 56% | over half of Gen Zers in the study (56%) monitor their workouts with wearables | of Gen Z in the survey track workouts with a watch or band | de la Gen Z interrogée suit son sport avec une montre ou un bracelet
+smart-home | 96% | 96% and 93% of the respective generations | of Gen Z homeowners own at least one smart device (small sample) | des propriétaires Gen Z ont au moins un objet connecté (petit échantillon)
+ai-tools | 31% | en s’appuyant sur un outil d’intelligence artificielle (31%) | of French 15-25s have already bought something with AI's help | des 15-25 ans français ont déjà acheté en s'aidant de l'IA
+music | 76% | 76% reporting buying records at least once a month | of Gen Z vinyl fans buy a record every month | des fans de vinyle Gen Z achètent un disque chaque mois
+video-streaming | 71% | 71% of Gen Z and 67% of millennials said they engaged with their favorites across multiple formats | of Gen Z fans follow a favourite across streaming, social and merchandise | des fans Gen Z suivent leur favori en streaming, sur les réseaux et en produits dérivés
+video-games | +31% | total November spending to a record $7.14 billion, up 31% | US games spending in November, a record driven by GTA VI | de dépenses en jeux vidéo aux États-Unis en novembre, un record porté par GTA VI
+live-events | 64% | 64 % des jeunes interrogés admettent avoir regretté un achat impulsif lié à une sortie | of young French adults regret an impulse buy made for a night out | des jeunes Français regrettent un achat impulsif lié à une sortie
+books | 51% | 51 per cent of UK 16 to 25-year-olds discover new books on the app | of UK 16-25s discover books on TikTok (TikTok's own survey) | des 16-25 ans britanniques découvrent des livres sur TikTok (enquête de TikTok)
+collectibles | 57% | Fifty-seven percent of Gen Z and millennials bought a blind box | of US Gen Z and millennials bought themselves a blind box | des Gen Z et millennials américains se sont offert une blind box
+hobbies | 78% | 78% of Gen Z consumers said they're prioritizing screen-free gifts | of US Gen Z put screen-free gifts first this year | de la Gen Z américaine privilégie les cadeaux sans écran cette année
+travel | 56% | More than half of respondents (56%) had already traveled specifically for one | of US travellers aged 18 to 35 have already taken a trip for a concert or an event | des voyageurs américains de 18 à 35 ans sont déjà partis pour un concert ou un événement
+gym | +50% | the number of strength activities increasing by 50% | strength sessions on Strava in a year, more than double for Gen Z | de séances de musculation sur Strava en un an, plus du double chez la Gen Z
+sports | 48% | 48% play a sport or do an outdoor activity | of US Gen Z play a sport or go outdoors on half their weekends | de la Gen Z américaine fait du sport ou du plein air un week-end sur deux
+supplements | 48% | found 48% of U.S. Gen Z consumers had bought vitamins | of US Gen Z bought vitamins in the past six months | de la Gen Z américaine a acheté des vitamines en six mois
+mental-wellness | 41% | drive more than 41% of annual wellness spending | of US wellness spending comes from Gen Z and millennials, 36% of adults | des dépenses bien-être américaines viennent de la Gen Z et des millennials, 36 % des adultes
+sleep | 48% | 48% actively optimizing their sleep | of US Gen Z actively work on their sleep | de la Gen Z américaine travaille activement son sommeil
+period-care | 24% | 24% of teens | of US teens have struggled to afford period products | des adolescentes américaines ont eu du mal à payer leurs protections
+home-decor | 74% | 74% of Gen Z consumers say they purchase home furnishings only when they absolutely must | of US Gen Z buy for the home only when they must | de la Gen Z américaine n'achète pour la maison que si nécessaire
+plants | 38% | 38% of respondents aged 18 to 24 | of US 18-24s bought their first plant during the pandemic | des 18-24 ans américains ont acheté leur première plante pendant la pandémie
+kitchen | 61% | usage highest among Gen Z and Millennials (61 percent weekly each) | of US Gen Z use an air fryer every week | de la Gen Z américaine utilise un air fryer chaque semaine
+furniture | 66% | 66% say they actually prefer to shop for furniture in-store | of US Gen Z would rather buy furniture in a shop than online | de la Gen Z américaine préfère acheter ses meubles en magasin
+electric-cars | 32% | 32 % des jeunes considèrent qu’ils pourraient passer à un véhicule électrique | of French 15-29s could go electric, but with difficulty | des 15-29 ans français pourraient passer à l'électrique, mais difficilement
+used-cars | 74% | 74% of Gen Z shoppers use social media during their vehicle research | of Gen Z car shoppers use social media in their search | des acheteurs auto Gen Z passent par les réseaux pour chercher
+ride-hailing | 28% | 28 % déclarent déjà pratiquer l’une de ces solutions | of French 15-29s car-pool or share a car | des 15-29 ans français pratiquent covoiturage ou autopartage
+micromobility | 85% | 85% of respondents living in cities or on college campuses | of US city and campus residents surveyed know shared bikes and scooters | des habitants de villes et campus américains interrogés connaissent vélos et trottinettes partagés
+shopping-apps | 47% | Nearly half (47%) of Gen Z/Y shoppers have used TikTok Shop | of British Gen Z and millennials used TikTok Shop in three months | des Britanniques Gen Z et millennials ont utilisé TikTok Shop en trois mois
+social-apps | 86% | se tourner vers les réseaux sociaux (86%) | of French 15-25s check social media before buying | des 15-25 ans français vérifient sur les réseaux avant d'acheter
+bnpl | 63% | 63% of Gen Z shoppers plan to use buy now, pay later | of US Gen Z planned to split their holiday purchases | de la Gen Z américaine prévoyait de payer ses cadeaux en plusieurs fois
+investing | 65% | elles représentent 65 % de leurs revenus nets | of the net income of French 18-24s goes to fixed costs, €1,748 a month | des revenus nets des 18-24 ans français partent en dépenses contraintes, 1 748 € par mois
+pet-care | 44% | 44 percent of Gen Z renters live with a pet | of US Gen Z renters live with a pet | des locataires Gen Z américains vivent avec un animal
+online-learning | 92% | Among Gen Z respondents, 92% used AI for learning | of Gen Z in the survey have used AI to learn | de la Gen Z interrogée a utilisé l'IA pour apprendre
+nail-care | +130% | how to do plaid nails +130% | Pinterest searches for plaid nails in a year | de recherches Pinterest pour des ongles à carreaux en un an
+shoes | +13% | Crocs sales are up 13% | Crocs sales on StockX in 2026, after two years of decline | de ventes Crocs sur StockX en 2026, après deux ans de baisse

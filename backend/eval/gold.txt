@@ -1,0 +1,59 @@
+# The answer to each question of eval/categories.py: category | figure | exact words of the source.
+# Frozen, so that a new figure on the site does not change what is measured.
+activewear | 30% | more likely to be in the market for activewear/loungewear right now (30%
+ai-tools | 31% | en s’appuyant sur un outil d’intelligence artificielle (31%)
+alcohol | 39% | 39% of Gen Z said they intended to stay completely dry
+asian-food | +50% | surged by 50 percent over the past year
+audio | 71% | ownership rates of 71% and 65%
+bags | 45% | jusqu’à 45% de leurs sacs à main
+bnpl | 63% | 63% of Gen Z shoppers plan to use buy now, pay later
+books | 51% | 51 per cent of UK 16 to 25-year-olds discover new books on the app
+clothing | 44% | 44 % de la Gen Z américaine découvre quotidiennement de nouvelles marques
+coffee-matcha | 74% | 74% of US Gen Z consumers ordered iced coffee
+collectibles | 57% | Fifty-seven percent of Gen Z and millennials bought a blind box
+electric-cars | 32% | 32 % des jeunes considèrent qu’ils pourraient passer à un véhicule électrique
+energy-drinks | +11% | Energy drink rose 11.2% year on year
+eyewear | 68% | loyalty advantage (68% and 57%
+food-delivery | 78% | 78% of Gen Zers purchase takeaway food
+fragrance | 77% | 77% of teen girls and 51% of teen boys wear fragrance every day
+functional-drinks | 80% | 80% of Gen Z consume functional beverages at least every two weeks
+furniture | 66% | 66% say they actually prefer to shop for furniture in-store
+gaming-hardware | 58% | 58% use consoles and 54% use PCs
+gym | 47% | 47% of new gym joins in 2025 came from Gen Z
+haircare | 72% | 72 % des consommatrices de la Gen Z se lavent les cheveux tous les 2 à 3 jours
+hobbies | 78% | 78% of Gen Z consumers said they're prioritizing screen-free gifts
+home-decor | 74% | 74% of Gen Z consumers say they purchase home furnishings only when they absolutely must
+investing | 50% | 50 % des jeunes dépassent leur budget d'au moins 60 € par mois
+jewelry | 23% | just under a quarter (23%
+kitchen | 61% | usage highest among Gen Z and Millennials (61 percent weekly each)
+live-events | 64% | 64 % des jeunes interrogés admettent avoir regretté un achat impulsif lié à une sortie
+makeup | 82% | 82% of young adult males use it monthly or more
+mens-grooming | 95% | 95 % des jeunes hommes de 18 à 25 ans se parfument
+mental-wellness | 58% | Over half (58%) of Gen Z admitted to hiding
+micromobility | 85% | 85% of respondents living in cities or on college campuses
+music | 76% | 76% reporting buying records at least once a month
+online-learning | 45% | 45% of Gen Z actively learning a new language
+oral-care | 81% | 81%) of Gen Z respondents agree that protecting oral health
+period-care | 24% | 24% of teens
+pet-care | 70% | with 70% owning multiple pets
+plant-based | 13% | one in eight Gen Z respondents (13%) said they plan to follow a plant-based diet
+plants | 38% | 38% of respondents aged 18 to 24
+recovery | 72% | 72% of Gen Z clients saying they’ve abandoned a booking
+ride-hailing | 28% | 28 % déclarent déjà pratiquer l’une de ces solutions
+secondhand | 57% | 57.4 percent of Gen Z respondents bought secondhand or resale online
+shopping-apps | 45% | via du live shopping sur TikTok, Instagram ou Snapchat (45%)
+skincare | 68% | 68% of Gen Z men 18-27-years-old used facial skincare
+sleep | 48% | 48% actively optimizing their sleep
+smart-home | 96% | 96% and 93% of the respective generations
+smartphones | 87% | 87 percent of teens reporting they own an iPhone
+snacks | 72% | 72% consuming between one and six treats a day
+sneakers | 27% | 27 percent of Gen Z willing to pay a premium for sneakers
+social-apps | 86% | se tourner vers les réseaux sociaux (86%)
+sports | 48% | 48% play a sport or do an outdoor activity
+supplements | 31% | only 31% had bought no supplements at all
+sweets | 55% | 55% preferring candy compared with 53%
+travel | 60% | 60% of Gen Z Brits say they’ll go abroad more in 2026
+used-cars | 74% | 74% of Gen Z shoppers use social media during their vehicle research
+video-games | 90% | gamer identification at 90% for Gen Z
+video-streaming | 71% | 71% of Gen Z and 67% of millennials said they engaged with their favorites across multiple formats
+wearables | 56% | over half of Gen Zers in the study (56%) monitor their workouts with wearables

@@ -1,168 +1,126 @@
-<div align="center">
-
 # Zentrend
 
-**Browse what Gen Z buys. Ask the studies why.**
-A storefront-style research platform over 52 product categories (beauty to cars) and 156 product types, with an agentic RAG analyst that answers from 67 research reports and a 6,000-respondent panel, every number cited to its source. English and French.
+**What Gen Z buys, category by category, with the evidence.**
 
-Claude Opus 5.5 · FastAPI · DuckDB · Hybrid retrieval (BM25 + embeddings + cross-encoder) · Next.js 16 · Measured with an eval harness
+Zentrend follows 61 purchase categories, 306 trends and 128 brands, from skincare and sneakers to energy drinks, vinyl, second-hand fashion and buy now pay later. It reads studies, press, public conversation and official statistics, measures what rises and what falls, and answers questions with citations that are checked before they are shown. English and French. No API key needed.
 
-![Storefront](docs/screenshots/home.png)
-
-</div>
-
----
-
-## Why this project
-
-Marketing teams sit on stacks of market studies and survey data, yet simple questions still need an analyst: *"Where do 16-19 year-olds discover skincare, and how is that different for 25-29?"* Plain RAG over PDFs is not enough here. It paraphrases numbers, mixes up segments and gives no way to check an answer.
-
-Zentrend treats the two kinds of evidence differently:
-
-| Evidence | Tool | Why |
-|---|---|---|
-| Qualitative research (reports, trends, recommendations) | `search_research`: hybrid retrieval over section-aware chunks | Context and explanations are best found semantically |
-| Quantitative survey data (penetration, spend, channel mix, by country/age/gender/income) | `query_survey`: typed, parameterised aggregates over respondent-level data | Numbers must be **computed, not retrieved**. The model never writes SQL |
-
-Claude plans the analysis, calls both tools (in parallel when it can), and writes an answer in which every claim carries a citation: `[D1]` for a survey dataset, `[S3]` for a research passage. The UI shows the agent's trace live and links every citation to the exact table or passage.
-
-## Features
-
-- **Storefront home**: search, sector tiles, trending products, fastest-growing categories and a cars & mobility spotlight, all with openly licensed photography.
-- **Pick a category, ask its studies**: each category page has a photo hero, its KPIs, the product types Gen Z buys (with photos, prices, trend and share of buyers), analytics tabs, and an **"Ask the studies" panel scoped to that category**.
-- **Product pages**: share of category buyers, reach, age and gender profile, main channel, splits by age and market, the research passages that mention the product, and a one-click question to the analyst.
-- **Ask the analyst**: streaming chat with a live analysis trace, inline citation chips, generated charts, and an evidence panel with the cited datasets (with base sizes and low-base warnings) and passages (opening the source report at the cited section).
-- **Bilingual (EN / FR)**: the whole interface, category and product names, and the analyst's answers switch language; the corpus itself stays in English.
-- **Categories**: 52 categories in 9 sectors as a photo grid or an opportunity map (penetration × growth × wallet share), with filters and sorting.
-- **Compare**: up to four categories on a radar chart and a scorecard.
-- **Research library**: every document the agent can cite, with a reader.
-- **Evals & retrieval lab**: benchmark results, plus one query run side by side through BM25, dense, hybrid and hybrid + rerank.
-- **Bring your own research**: `python -m app.ingest add report.pdf --category skincare` imports PDF, Markdown, text or HTML into the same pipeline.
-- **Runs without an API key**: a deterministic offline analyst uses the same tools and event stream, so the whole product can be demoed and tested offline.
+![Home](docs/screenshots/home.png)
 
 <table>
-<tr>
-<td><img src="docs/screenshots/category.png" alt="Category page with the scoped analyst"></td>
-<td><img src="docs/screenshots/product.png" alt="Product page"></td>
-</tr>
-<tr>
-<td><img src="docs/screenshots/ask.png" alt="Ask the analyst"></td>
-<td><img src="docs/screenshots/categories.png" alt="Categories"></td>
-</tr>
-<tr>
-<td><img src="docs/screenshots/compare.png" alt="Compare"></td>
-<td><img src="docs/screenshots/lab.png" alt="Evals & retrieval lab"></td>
-</tr>
+<tr><td><img src="docs/screenshots/category.png" alt="A category page"></td><td><img src="docs/screenshots/trends.png" alt="What moves inside a category"></td></tr>
+<tr><td><img src="docs/screenshots/analyst.png" alt="The analyst"></td><td><img src="docs/screenshots/figures.png" alt="Figures from studies, one dot per percent"></td></tr>
 </table>
+
+## Everything measured is real
+
+There is no synthetic panel and no placeholder figure. These sources run without a key:
+
+| Source | What it measures | What it does not |
+|---|---|---|
+| 217 studies, rankings and papers on consumers, most of them about young people | Stated habits, budgets, where they shop | A single method: samples and dates differ |
+| 36 press and consultancy feeds | What the trade press ties together | Full articles: most feeds give a summary |
+| Wikipedia pageviews, 6 languages | Curiosity, day by day since 2023 | Purchases, age, country |
+| Bluesky posts | Posting pace, purchase intent, fatigue, tone | Gen Z alone: its audience is older |
+| Open Food Facts, Open Beauty Facts | New products on shelves, brands, countries | Units sold |
+| Apple charts: apps, songs, e-books | Ranks of the day in 6 markets | Gen Z alone: all ages, no revenue |
+| Eurostat | What 16-24 year-olds buy online in Europe | Narrow products |
+| US Bureau of Labor Statistics | Spending of households under 25 | Individuals |
+| Wikipedia most-read, 8 countries | Subjects nobody asked to track | Subjects without an article |
+| Google Trends, daily feed | Today's surging searches | History per product (use the CSV import) |
+
+**TikTok** has no free feed that allows automated collection. Its signal here is indirect: what studies and articles say about it, which categories it is named with, and official exports you import as files. YouTube, Reddit and eBay connectors are written but **not exercised against the live services**, because they need your own free key (see [.env.example](.env.example)).
+
+## What it does
+
+- **Shelf**: every category is an object you can spin, with its own colour and its leading figure.
+- **Right now**: the names that sell, are searched or are played today, each read in a dated ranking. A name leaves the page 240 days after its source was published, so the site cannot freeze on an old year. 46 of the 61 categories have such a list.
+- **Category page**: what is current, what moves inside, what studies found, the official figure, the shops and brands named, the reading list, and an analyst limited to that category.
+- **Trend page**: the curve, a 13-week projection, whether it sells, and what people, press and statistics say.
+- **Trends**: every subject ranked, rising ones set against the supply that can be observed, and abnormal rises found outside the watchlist.
+- **Brands**: the subjects each brand is tied to in the press, and the rising ones it is absent from.
+- **Markets**: what 16-24s buy, country by country.
+- **Analyst**: a question in plain language, an answer with sources.
+- **Compare** and **Alerts**: two to four subjects on one curve, stage changes and your own thresholds.
+
+Attention is never presented as sales. When only curiosity is measured, the page says so.
+
+## How well does it work?
+
+**Retrieval.** One question per category, in French and English, 112 in all. A passage counts only when it contains the exact figure that answers (`uv run python -m eval.categories --all`):
+
+| Mode | Answer ranked first | Answer in the top 5 | Median time |
+|---|---:|---:|---:|
+| Lexical | 25% | 55% | 4 ms |
+| Dense | 44% | 74% | 14 ms |
+| Hybrid | 46% | 71% | 19 ms |
+| Hybrid + rerank | **60%** | **81%** | 0.8 s |
+
+On 25 beauty questions, each in both languages, the answer is in the top 5 for 92% (`eval.beauty`). Both sets were written knowing that the answer exists in the corpus: they measure the search, not the coverage.
+
+Reranking earns its time on figures only. When the question is merely "which texts are about this subject" (`make eval`), plain hybrid search does as well or better: precision@5 of 0.58 against 0.52 in English, 0.39 against 0.36 in French.
+
+**The detector describes, it does not predict.** It was replayed on 23 past dates (January 2025 to September 2026), seeing only the data available then. Over the next 13 weeks, attention rose by more than 10% in 23.5% of all cases. Among subjects called *growing* it was 24.0%, and among those called *emerging* 29.7%. Read a stage as a picture of today.
+
+**The projection is modest.** It beats "nothing changes" on 123 of 274 curves, and is only shown as a direction there. Elsewhere the app says "stable". Median error: 14.2%. A curve whose usual error exceeds 60% gets no projection.
+
+## Getting started
+
+Needs [uv](https://docs.astral.sh/uv/), Node 22 or later and pnpm.
+
+```bash
+make install
+make build
+make api        # http://localhost:8477
+```
+
+The first start collects the sources in the background. Wikipedia limits the request rate, so the full history takes a few hours; pages fill in as it arrives. `make collect` does the same from the command line.
+
+**Mac app**: `make app` builds `Zentrend.app`, installs it in `~/Applications` and puts a shortcut on the Desktop. `./mac/build.sh --dock` also adds it to the Dock. The app starts its own server and stops it when you quit. It needs the Xcode command line tools, and this folder must stay in place.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    U[Marketer] -->|question| W[Next.js 16 UI]
-    W -->|POST /api/chat · SSE| A[FastAPI]
-    A --> L{Analyst}
-    L -->|ANTHROPIC_API_KEY set| C[Claude agent loop<br/>Opus 5.5 · adaptive thinking<br/>tool use · prompt caching]
-    L -->|no key| O[Offline rule-based analyst]
-    C & O --> T[Toolbox]
-    T --> R[search_research]
-    T --> S[query_survey]
-    T --> G[create_chart]
-    R --> H[Hybrid retriever<br/>BM25 + bge-small embeddings<br/>RRF fusion → MiniLM cross-encoder]
-    H --> K[(67 reports · 527 chunks)]
-    S --> D[(DuckDB over Parquet<br/>6,000 respondents · 52 categories · 156 product types)]
+    S[10 open sources<br/>+ keyed connectors + file imports] --> J[jobs: schedule, retry, deduplicate]
+    J --> D[(SQLite<br/>observations, documents, mentions)]
+    D --> E[intelligence: categories, season, stage,<br/>market reading, projection, alerts]
+    D --> R[retrieval: BM25 + embeddings<br/>rank fusion, reranker]
+    E --> A[analyst: plan, gather, write]
+    R --> A
+    A --> V[verifier: every figure<br/>and citation checked]
+    E --> API[FastAPI]
+    V --> API
+    API --> W[React, Three.js, GSAP, D3]
+    W --> M[Mac app]
 ```
 
-**Request flow.** The agent loop (`backend/app/agent.py`) streams Claude's text to the browser while it runs, executes the tool calls locally, assigns stable citation IDs per conversation (`SourceRegistry`), and sends `tool_call`, `source`, `dataset`, `chart`, `text` and `done` events over SSE. Tool inputs are validated with Pydantic before execution, and invalid calls go back to the model as `is_error` tool results so it can correct itself.
+- `backend/app/catalog`: the categories, the trends, the list of studies and the leading figure of each category. A leading figure is shown only while its exact words are still in the collected source.
+- `backend/app/connectors`: one file per family of sources. Adding one means writing a `run` function and one line in the registry.
+- `backend/app/intelligence`: series, stages, categories, market reading, replay on the past.
+- `backend/app/rag`: texts are cut into short passages so that a figure is found by the sentence that states it. The planner turns a question into data calls and searches, the writer drafts from that evidence, and the verifier checks every figure against it. The writer is the Anthropic API when a key is set, the local Claude Code CLI if installed, or a built-in writer.
+- `web/src/stage`: 80 objects modelled in code, and the engine that displays them. [docs/design.md](docs/design.md) explains the art direction.
+- `mac`: a native window in one Swift file.
 
-**Design decisions**
+The server listens on your own machine and has no user accounts. Do not expose it to the internet as it is.
 
-- **Numbers come from a query engine, not from text.** `query_survey` takes a closed vocabulary (metric, categories, one breakdown, filters) and builds parameterised DuckDB queries. Every result carries `n` and flags bases under 80 respondents.
-- **Hybrid retrieval, measured.** BM25 handles exact terms ("dupes", "creatine"). Dense embeddings handle paraphrases ("pre-loved clothing" → resale). Reciprocal Rank Fusion combines them, and an optional cross-encoder reranks the top 20. A pure cross-encoder order lost document recall, so its score is blended with the RRF score (weight 0.3).
-- **Contextual chunks.** Chunks follow Markdown sections, and each one is embedded with its document title and section heading, so a passage such as "64% buy on resale apps" stays attributable when it is retrieved alone.
-- **A hand-written agent loop on the Messages API.** The tools are local and request-scoped, and every step must stream to the UI, so the loop stays in-process: adaptive thinking, the effort setting, top-level prompt caching, server-side refusal fallbacks (with an automatic retry without them if a deployment rejects the parameter), and typed error handling for rate limits, authentication and connection failures.
-- **Grounded by design, honest by default.** The system prompt requires a citation for every number, caveats for low bases, and an explicit "the evidence does not cover this" instead of a guess.
-
-## Evaluation
-
-`make eval` runs two benchmarks and writes `data/eval/report.{json,md}`, which the **Evals** page displays.
-
-**Retrieval**: 208 generated queries written with category *aliases* and trend names (for example *"Where do young consumers usually buy trainers?"*, *"Emerging trends: skin-cycling"*), each with a gold document and section:
-
-| Strategy | Hit@1 | Hit@5 | MRR@10 | Section Hit@5 | p50 latency |
-|---|---|---|---|---|---|
-| BM25 | 81.7% | 97.1% | 0.871 | 32.7% | 0.3 ms |
-| Dense (bge-small-en-v1.5) | 84.1% | 97.1% | 0.900 | 36.1% | 4.4 ms |
-| **Hybrid (RRF)** | **91.3%** | **99.5%** | **0.949** | 39.4% | 4.9 ms |
-| Hybrid + rerank (blended) | 90.9% | **99.5%** | 0.944 | **49.5%** | 453 ms |
-
-Hybrid fusion adds 7 to 10 points of Hit@1 over either retriever alone. Reranking does not improve document ranking, but it lifts exact-section precision by 10 points, which matters for citation quality. The rerank blend weight was chosen on this same query set (there is no held-out split), so treat that gain as optimistic.
-
-**Answers**: questions whose gold value is computed from the panel (penetration, spend, segment cuts, main channel). An answer passes when it states the gold value (±1) and cites a survey dataset. The committed report comes from the **offline analyst**. It is a pipeline smoke test, not a model score: its rules match the templated questions. Set `ANTHROPIC_API_KEY` and run `make eval` to benchmark the Claude agent (accuracy, citation rate, latency and token usage are recorded per question).
-
-## The data (read this)
-
-The corpus is **synthetic** and is labelled as synthetic everywhere in the product. Real market studies are licensed and cannot be redistributed. So the repository ships a generator that makes the demo internally consistent:
-
-1. `backend/app/corpus/spec.py`: 52 categories with hand-tuned, plausible parameters (penetration, spend, channels, discovery, drivers, values, gender/age skews), plus a qualitative insight and a recommendation for each.
-   `backend/app/corpus/catalog.py`: three product types per category (156 in all) with typical prices, trend direction, age skew and French names. Product types are generic (no brands), so no figure is ever attributed to a real company.
-2. `backend/app/corpus/survey.py`: simulates 6,000 respondents aged 16-29 in FR/UK/DE/ES/IT/US. The intercepts are calibrated so overall penetration matches the spec, and segments differ through documented effects.
-   Each buyer also records the product type they bought most often, so product shares, age profiles and channels are computed, not invented.
-3. `backend/app/corpus/reports.py`: writes 52 category reports, 9 sector overviews, 5 thematic reports and a methodology note, **with every figure computed from the simulated panel**. Text and survey queries therefore never disagree, which is what makes the answer benchmark possible.
-
-For real use, import licensed research with the ingestion CLI. Imported documents go through the same chunking, indexing and citation pipeline.
-
-**Photos.** All 208 images (52 category heroes, 156 products) are openly licensed (mostly CC0 from StockSnap and Rawpixel, plus CC BY / CC BY-SA from Flickr and Wikimedia Commons), fetched through the [Openverse](https://openverse.org) API by `backend/scripts/fetch_images.py`, filtered for modern photography without visible brands, reviewed by hand, resized to WebP and served from the repository. Every image is credited in `web/public/img/credits.json` and on the app's **Image credits** page.
-
-## Getting started
-
-Requirements: Python 3.12+ with [uv](https://docs.astral.sh/uv/), Node 22+ with pnpm.
+## Tests
 
 ```bash
-make install        # backend (uv) + frontend (pnpm)
-cp .env.example .env  # optional: add ANTHROPIC_API_KEY for the Claude agent
-make dev            # API on :8000, UI on http://localhost:3000
+make test
+make lint
 ```
 
-The first start downloads the embedding model (~70 MB) and the reranker (~80 MB) and builds the vector index (about 30 s). Later starts load the cached index.
+Tests run without network access or model downloads, on fixtures. They cover the series maths, stages, categories, studies, connectors, API, citation checks, text contrast and the objects.
 
-Other commands:
+## Limits
 
-```bash
-make test           # 29 backend tests + frontend type-check and lint
-make eval           # retrieval + answer benchmarks
-make data           # regenerate the synthetic panel, reports and index
-make docker         # full stack with Docker Compose
-cd backend && uv run python -m app.ingest add path/to/report.pdf --category skincare
-```
-
-## Project structure
-
-```
-backend/
-  app/
-    agent.py          Claude tool loop (streaming, validation, fallbacks, errors)
-    offline.py        Deterministic analyst with the same tools and events
-    tools.py          Tool schemas, input validation, citation registry
-    survey.py         Typed DuckDB analytics over the panel
-    retrieval/        Section-aware chunking, BM25, dense index, RRF, reranking
-    corpus/           Category spec, product catalogue, panel simulator, report generator
-    ingest.py         CLI: build / add / index / list
-    main.py           FastAPI: chat (SSE), search, survey, categories, documents, eval
-  scripts/            Openverse image fetcher and curation passes (with attribution)
-  eval/run_eval.py    Retrieval + answer benchmarks
-  tests/              Unit, API and agent-loop tests (scripted fake Claude client)
-web/                  Next.js 16 (App Router, cache components), Tailwind v4, Recharts, EN/FR i18n
-  public/img/         Category and product photos + credits.json
-data/                 Synthetic panel (Parquet), corpus (Markdown), eval report
-```
-
-## Limitations and next steps
-
-- The answer benchmark for the Claude agent needs an API key and is not committed. An LLM-as-judge faithfulness score is a natural next metric.
-- Conversation memory carries only previous answers as text. Earlier tool results are not replayed.
-- A natural extension is per-client corpora with authentication, and a hosted vector store for larger libraries.
+- Attention on Wikipedia covers all ages. Only Eurostat and BLS isolate young people.
+- Most studies sample the United States, the United Kingdom or France. Beauty is the best covered sector.
+- The "right now" rankings are mostly American and often cover all ages; each one says so. TikTok Shop figures are estimates by FastMoss. The list itself is edited by hand from its sources.
+- The count of shops and brands is a count of texts that name them, not of sales.
+- The watchlist was chosen in 2026, so the replay on the past carries some hindsight.
+- Press history starts at the first collection for most titles.
 
 ## License
 
-MIT
+[MIT](LICENSE).
